@@ -1,12 +1,12 @@
 {
- "aggiornato_al": "2026-12-23T21:27:14+00:00",
+ "aggiornato_al": "2026-12-24T14:12:29+00:00",
  "fonti": {
   "bond": {
    "stato": "ok",
    "titoli": 1056
   },
   "controllo": {
-   "sospetti": 0
+   "sospetti": 3
   },
   "francoforte": {
    "ok": 10,
